@@ -1,5 +1,1 @@
-package main
-import "fmt"
-func main() {
-    fmt.Println("Hello, GKE and Artifact Registry!")
-}
+package main; import "fmt"; func main() { fmt.Println("Hello from Master") }
